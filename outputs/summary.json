@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-11-27T05:40:52.091070+00:00",
+  "source": {
+    "url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+    "final_url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+    "http_status": 200,
+    "size_bytes": 23715478,
+    "sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+    "zip_member": "Online Retail.xlsx"
+  },
+  "python_version": "3.12.3",
+  "pandas_version": "3.1.0",
+  "openpyxl_version": "3.1.5",
+  "matplotlib_version": "3.11.2",
+  "summary": {
+    "raw_rows": 541909,
+    "included_lines": 530104,
+    "excluded_lines": 11805,
+    "first_raw_timestamp": "2010-12-01 08:26:00",
+    "last_raw_timestamp": "2011-12-09 12:50:00",
+    "gross_turnover_gbp": 10666684.544,
+    "orders": 19960,
+    "aov_gbp": 534.403033266533,
+    "identified_orders": 18532,
+    "unidentified_or_conflicting_orders": 1428,
+    "invoices_with_multiple_known_customer_ids": 0,
+    "invoices_with_multiple_timestamps": 42,
+    "invoices_spanning_multiple_calendar_months": 0,
+    "identified_customers": 4338,
+    "customers_with_2plus_observed_orders": 2845,
+    "observed_repeat_share_pct": 65.58321807284463,
+    "eligible_customers_30d": 4070,
+    "repeat_customers_30d": 907,
+    "repeat_30d_pct": 22.285012285012286
+  }
+}

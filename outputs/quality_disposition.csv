@@ -1,0 +1,8 @@
+disposition,rows,percent_of_raw
+cancellation_invoice_C,9288,1.7139
+nonpositive_or_invalid_quantity,1336,0.2465
+nonpositive_or_invalid_unit_price,1181,0.2179
+invalid_or_missing_date,0,0.0000
+missing_invoice,0,0.0000
+missing_stock_code,0,0.0000
+included,530104,97.8216

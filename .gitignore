@@ -1,0 +1,8 @@
+# Исходный датасет не хранится в репозитории
+/data/raw/
+/data/.matplotlib/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

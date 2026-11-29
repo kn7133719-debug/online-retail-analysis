@@ -1,0 +1,14 @@
+flag,rows,percent_of_raw
+cancellation_invoice_C,9288,1.7139
+negative_quantity,10624,1.9605
+zero_quantity,0,0.0000
+missing_or_nonfinite_quantity,0,0.0000
+negative_unit_price,2,0.0004
+zero_unit_price,2515,0.4641
+missing_or_nonfinite_unit_price,0,0.0000
+invalid_or_missing_date,0,0.0000
+missing_invoice,0,0.0000
+missing_stock_code,0,0.0000
+missing_customer_id,135080,24.9267
+missing_description,1454,0.2683
+exact_duplicate_rows_after_first_retained,5268,0.9721
